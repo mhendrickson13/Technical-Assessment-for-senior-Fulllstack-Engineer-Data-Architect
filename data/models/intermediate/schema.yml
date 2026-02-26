@@ -1,0 +1,19 @@
+version: 2
+
+models:
+  - name: int_invoice_totals
+    columns:
+      - name: invoice_id
+        tests:
+          - unique
+          - not_null
+      - name: total_amount
+        tests:
+          - not_null
+
+  - name: int_payment_summary
+    columns:
+      - name: invoice_id
+        tests:
+          - unique
+          - not_null

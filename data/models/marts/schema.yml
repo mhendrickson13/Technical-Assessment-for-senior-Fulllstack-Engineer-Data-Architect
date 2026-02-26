@@ -1,0 +1,30 @@
+version: 2
+
+models:
+  - name: mart_invoice_ledger
+    columns:
+      - name: invoice_id
+        tests:
+          - unique
+          - not_null
+      - name: invoice_number
+        tests:
+          - unique
+          - not_null
+      - name: customer_id
+        tests:
+          - not_null
+      - name: customer_name
+        tests:
+          - not_null
+      - name: total_amount
+        tests:
+          - not_null
+      - name: balance_due
+        tests:
+          - not_null
+      - name: status
+        tests:
+          - not_null
+          - accepted_values:
+              values: ["paid", "pending", "overdue", "cancelled"]

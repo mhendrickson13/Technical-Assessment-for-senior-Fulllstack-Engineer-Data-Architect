@@ -1,0 +1,6 @@
+customer_id,customer_name,customer_email,billing_address,created_at
+CUST-001,Acme Corporation,billing@acme.com,"123 Industrial Blvd, Chicago, IL 60601",2024-01-15T09:00:00
+CUST-002,Globex Industries,ap@globex.com,"456 Commerce Dr, Austin, TX 78701",2024-02-01T10:30:00
+CUST-003,Initech LLC,invoices@initech.com,"789 Tech Park Way, San Jose, CA 95110",2024-02-20T14:15:00
+CUST-004,Umbrella Corp,finance@umbrella.com,"321 Research Pkwy, Boston, MA 02101",2024-03-05T08:45:00
+CUST-005,Stark Enterprises,accounts@stark.com,"555 Innovation Ave, New York, NY 10001",2024-03-18T11:00:00

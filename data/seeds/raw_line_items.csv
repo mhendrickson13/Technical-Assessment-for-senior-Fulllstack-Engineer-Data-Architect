@@ -1,0 +1,23 @@
+line_item_id,invoice_id,description,quantity,unit_price,tax_rate
+LI-001,INV-001,Consulting Services - March,40,150.00,0.08
+LI-002,INV-001,Travel Expenses,1,350.00,0.00
+LI-003,INV-002,Consulting Services - April,35,150.00,0.08
+LI-004,INV-002,Software License,1,500.00,0.08
+LI-005,INV-003,Engineering Support Q1,60,175.00,0.0825
+LI-006,INV-004,Engineering Support - May,45,175.00,0.0825
+LI-007,INV-004,Cloud Infrastructure,1,1200.00,0.0825
+LI-008,INV-005,Platform Development Sprint 1,80,200.00,0.0725
+LI-009,INV-005,QA Testing,20,125.00,0.0725
+LI-010,INV-006,Platform Development Sprint 2,80,200.00,0.0725
+LI-011,INV-007,Research & Analysis,30,225.00,0.0625
+LI-012,INV-007,Lab Equipment Rental,1,800.00,0.0625
+LI-013,INV-008,Research & Analysis - June,35,225.00,0.0625
+LI-014,INV-009,Strategic Advisory,20,300.00,0.08875
+LI-015,INV-009,Executive Briefing Package,1,1500.00,0.08875
+LI-016,INV-010,Strategic Advisory - June,25,300.00,0.08875
+LI-017,INV-010,Market Analysis Report,1,2000.00,0.08875
+LI-018,INV-011,Consulting Services - July,38,150.00,0.08
+LI-019,INV-011,Data Migration Support,1,750.00,0.08
+LI-020,INV-012,Platform Development Sprint 3,85,200.00,0.0725
+LI-021,INV-012,DevOps Configuration,10,175.00,0.0725
+LI-022,INV-013,Research & Analysis - July,20,225.00,0.0625

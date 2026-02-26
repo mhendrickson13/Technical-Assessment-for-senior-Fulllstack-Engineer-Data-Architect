@@ -1,0 +1,11 @@
+invoice_ledger:
+  target: prod
+  outputs:
+    dev:
+      type: duckdb
+      path: "{{ env_var('DUCKDB_PATH', 'dev.duckdb') }}"
+      threads: 4
+    prod:
+      type: duckdb
+      path: "{{ env_var('DUCKDB_PATH', 'invoice_ledger.duckdb') }}"
+      threads: 4

@@ -1,0 +1,58 @@
+version: 2
+
+seeds:
+  - name: raw_customers
+    columns:
+      - name: customer_id
+        tests:
+          - unique
+          - not_null
+      - name: customer_name
+        tests:
+          - not_null
+      - name: customer_email
+        tests:
+          - not_null
+
+  - name: raw_invoices
+    columns:
+      - name: invoice_id
+        tests:
+          - unique
+          - not_null
+      - name: customer_id
+        tests:
+          - not_null
+          - relationships:
+              to: ref('raw_customers')
+              field: customer_id
+      - name: status
+        tests:
+          - accepted_values:
+              values: ["paid", "pending", "overdue", "cancelled"]
+
+  - name: raw_line_items
+    columns:
+      - name: line_item_id
+        tests:
+          - unique
+          - not_null
+      - name: invoice_id
+        tests:
+          - not_null
+          - relationships:
+              to: ref('raw_invoices')
+              field: invoice_id
+
+  - name: raw_payments
+    columns:
+      - name: payment_id
+        tests:
+          - unique
+          - not_null
+      - name: invoice_id
+        tests:
+          - not_null
+          - relationships:
+              to: ref('raw_invoices')
+              field: invoice_id
